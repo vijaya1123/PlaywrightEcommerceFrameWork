@@ -3,7 +3,7 @@ import { table } from 'node:console'
 import { execPath } from 'node:process'
 
 test.describe('Checkout Process', () => {
-    test('@UI @master Order Summary Display Test Case', async ({ page }) => {
+    test('@New @UI @master Order Summary Display Test Case', async ({ page }) => {
 
 
         // Navigate to MacBook product to add to cart for checkout test

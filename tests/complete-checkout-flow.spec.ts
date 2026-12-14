@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test'
 import { pseudoRandomBytes } from 'node:crypto';
 
 test.describe('Checkout Process', () => {
-    test('@UI @master complete Checkout Flow', async ({ page }) => {
+    test('@New @UI @master complete Checkout Flow', async ({ page }) => {
 
         // Navigate to MacBook product to add to cart for checkout test
         await page.goto('https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=40')

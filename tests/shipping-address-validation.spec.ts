@@ -7,7 +7,7 @@ import { test, expect } from '@playwright/test';
 import { countReset } from 'node:console';
 
 test.describe('Checkout Process', () => {
-  test('@UI Shipping Address Validation', async ({ page }) => {
+  test('@New @UI Shipping Address Validation', async ({ page }) => {
     // Navigate to MacBook product to add to cart for checkout test
      await page.goto('https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=40')
 

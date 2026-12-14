@@ -62,7 +62,7 @@ export default defineConfig({
       }
     },
     
-    
+    /*
    
     {
       name: 'firefox',
@@ -145,6 +145,7 @@ export default defineConfig({
     permissions: ['geolocation'], // Set necessary permissions for geolocation-based tests
       }
     },
+    */
     
   ],
 

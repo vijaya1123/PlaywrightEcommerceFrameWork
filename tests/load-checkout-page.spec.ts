@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test'
 
 test.describe('Checkout process', () => {
-    test('@UI @master Load Checkout User Test Case', async ({ page }) => {
+    test('@New @UI @master Load Checkout User Test Case', async ({ page }) => {
 
 
         // Navigate to MacBook product to add to cart for checkout test

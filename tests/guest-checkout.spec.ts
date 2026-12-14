@@ -2,7 +2,7 @@
 import { test, expect } from '@playwright/test';
 
 test.describe('Checkout Process', () => {
-  test('@master Guest Checkout', async ({ page }) => {
+  test('@New @master Guest Checkout', async ({ page }) => {
     // Navigate to MacBook product to add to cart for checkout test
     await page.goto('https://www.cloudberrystore.services/index.php?route=product/product&language=en-gb&product_id=43');
 
