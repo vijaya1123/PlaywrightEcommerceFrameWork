@@ -8,7 +8,7 @@
      "test:one": "npx playwright test tests/guest-checkout.spec.ts --headed",
     "test:headed": "npx playwright test --headed ",
     "test:ui": " playwright test --ui",
-    "test:New": " playwright test --grep @New",
+    "test:New": "npx playwright test --grep @New",
     "test:debug": "npx playwright test --debug",
     "test:chrome": "npx playwright test --project=chromium",
     "test:firefox": "npx pywright laywright test --project=firefox",
