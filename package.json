@@ -17,6 +17,7 @@
     "test:cart": "npx playwright test --grep @pay --project=chromium",
     "test:checkout": "npx playwright test --grep @checkout",
     "test:products": "npx playwright test --grep @products",
+    "test:smoke": "npx playwright test --grep @smoke",
     "test:regression": "npx playwright test --grep @regression",
     "report:generate": "allure generate allure-results --clean -o allure-report",
     "report:open": "allure open allure-report",
